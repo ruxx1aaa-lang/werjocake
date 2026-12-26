@@ -1,6 +1,6 @@
 {
   "is_active": true,
-  "latest_version": "",
-  "download_url": "https://github.com/ruxx1aaa-lang/werjocake/releases/download/v1/werjocake.exe",
-  "shutdown_message": "An update will be available soon.",
+  "latest_version": "1.0.0",
+  "download_url": "https://github.com/ruxx1aaa-lang/werjocake/releases/download/v1.0.0/WerjoCake.exe",
+  "shutdown_message": "An update will be available soon."
 }
